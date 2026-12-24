@@ -1,5 +1,9 @@
 # makefun-boost-x-20261223
 
+![badge](https://make.fun/badge/boost-x-daily-20261223-2000.svg)
+![rank](https://make.fun/badge/boost-x-daily-20261223-2000/1126lizt/makefun-boost-x-20261223/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261223-2000/1126lizt/makefun-boost-x-20261223/reward.svg)
+
 This repository is an entry for the make.fun bounty "Boost make.fun's newest posts on X" (boost-x-daily-20261223-2000): https://make.fun/bounty/boost-x-daily-20261223-2000
 
 `main.ts` copies `POSTS.json` to the output directory (`/output` by default).
